@@ -1,0 +1,30 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy>=2.0.35
+psycopg2-binary
+alembic
+pgvector
+
+# Auth
+pyjwt
+bcrypt
+
+# AI / RAG
+langchain
+langchain-community
+langchain-text-splitters
+httpx
+
+# Document parsing
+pypdf
+python-docx
+chardet
+
+# Utilities
+pydantic>=2.9
+pydantic-settings
+python-dotenv
